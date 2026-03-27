@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resources>
+    <string name="app_name">File Explorer</string>
+    <string name="text_search">搜索文件/目录</string>
+    <string name="nav_root">根目录</string>
+    <string name="nav_desktop">桌面</string>
+    <string name="nav_downloads">下载</string>
+    <string name="nav_def_user">用户</string>
+    <string name="file_mode_list">列表模式</string>
+    <string name="file_mode_grid">网格模式</string>
+    <string name="text_count">项</string>
+    <string name="request_directory_access">允许访问</string>
+    <string name="error_directory_permission_denied">未获得该目录访问权限</string>
+</resources>
